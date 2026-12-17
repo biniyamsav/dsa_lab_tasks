@@ -29,7 +29,17 @@ int BinarySearch(int list[], int n, int target) {
 }
 
 // 3. Bubble Sort
-
+void BubbleSort(int list[], int n) {
+    for (int i = 0; i < n - 1; i++) {
+        for (int j = 0; j < n - i - 1; j++) {
+            if (list[j] > list[j + 1]) {
+                int temp = list[j];
+                list[j] = list[j + 1];
+                list[j + 1] = temp;
+            }
+        }
+    }
+}
     
 // 4. Simple Sort
 void SimpleSort(int list[], int n) {
